@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Band sheets</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="description" content="Sheets for guitar, bass and drums that play along with you.">
+<meta name="theme-color" content="#e4e9ef">
+<link rel="icon" href="icon.svg"><link rel="stylesheet" href="style.css">
+</head><body>
+<main class="list">
+<h1 class="big">Band sheets</h1>
+<p>Open a song to read your part while it plays. Turn yourself off to play along with the others.</p>
+<div class="who"><span id="who">What do you play?</span><div class="pick" id="part" role="group" aria-labelledby="who"></div></div>
+<ol class="songs" id="songs"></ol>
+</main>
+<script src="common.js"></script>
+<script>
+let part = saved.get('part') in PARTS ? saved.get('part') : 'guitar', songs = [];
+function draw() {
+  pick(document.getElementById('part'), PARTS, part, k => { part = k; saved.set('part', k); draw(); });
+  document.getElementById('songs').replaceChildren(...songs.map(s => {
+    const map = el('div', {className: 'map'}, ...songMap(s.sections, s.length));
+    map.setAttribute('aria-hidden', 'true');
+    return el('li', {}, el('a', {href: `song.html?id=${encodeURIComponent(s.id)}&part=${part}`},
+      el('div', {className: 'top'},
+        el('div', {}, el('h2', {className: 'big', textContent: s.title}), el('p', {className: 'by', textContent: s.artist})),
+        el('div', {className: 'facts num'}, ...facts(s).map(f => el('span', {textContent: f})))),
+      map));
+  }));
+  fitMaps();
+}
+draw();
+fetch('songs/index.json', {cache: 'no-cache'}).then(r => { if (!r.ok) throw 0; return r.json(); }).then(d => { songs = d; draw(); })
+  .catch(() => document.getElementById('songs').replaceChildren(el('li', {className: 'note', textContent: 'The song list did not load. Check your connection and reload the page.'})));
+</script>
+</body></html>

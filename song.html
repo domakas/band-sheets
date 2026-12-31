@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Band sheets</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#e4e9ef">
+<link rel="icon" href="icon.svg"><link rel="stylesheet" href="style.css">
+</head><body>
+<div class="player" id="player">
+<div class="rail">
+<header class="top-bar">
+  <a class="icon" href="./" aria-label="All songs"><svg width="24" height="24" viewBox="0 0 24 24"><path d="M15.5 4 7.5 12l8 8 1.8-1.8L11.1 12l6.2-6.2z"/></svg></a>
+  <div><h1 class="big" id="title">Loading</h1><p id="facts" class="num"></p></div>
+  <div class="actions"><button class="text-btn" id="size" type="button"></button><a class="text-btn" id="pdf" target="_blank" rel="noopener">PDF</a></div>
+</header>
+<div class="pick" id="part" role="group" aria-label="Sheet"></div>
+<section class="now" id="now" aria-label="Now playing">
+  <div class="chord"><span id="shape"></span><div><b class="big" id="chord"></b><small id="sounds"></small></div></div>
+  <div class="next"><small>Next</small><b class="big" id="next"></b></div>
+  <div class="where num"><b id="section"></b><span id="count"></span><div class="beats" id="beats"></div></div>
+</section>
+</div>
+<main class="sheet" id="sheet"></main>
+<footer class="dock">
+  <div class="map" id="map" role="slider" tabindex="0" aria-label="Position in the song" aria-valuemin="1"></div>
+  <div class="keys">
+    <button id="play" type="button" disabled>Loading</button>
+    <div id="clock" class="num"><b id="bar"></b><span id="time"></span></div>
+    <button class="flip" id="loop" type="button" aria-pressed="false">Repeat</button>
+    <button class="flip" id="mix" type="button" aria-expanded="false" aria-controls="mixer">Mixer</button>
+  </div>
+  <div class="pick" id="hear" role="group" aria-label="Who you hear"></div>
+  <div class="mixer" id="mixer" hidden></div>
+</footer>
+</div>
+<script src="common.js"></script>
+<script src="player.js"></script>
+</body></html>
