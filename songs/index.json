@@ -45,5 +45,60 @@
     "Chorus"
    ]
   ]
+ },
+ {
+  "id": "akys",
+  "title": "Akys",
+  "artist": "jautì",
+  "key": "A major",
+  "tempo": 141.0,
+  "capo": 2,
+  "length": 248.512,
+  "sections": [
+   [
+    0.0,
+    "Intro"
+   ],
+   [
+    27.234,
+    "Verse 1"
+   ],
+   [
+    64.681,
+    "Chorus"
+   ],
+   [
+    91.915,
+    "Interlude"
+   ],
+   [
+    105.532,
+    "Verse 2"
+   ],
+   [
+    142.979,
+    "Bridge"
+   ],
+   [
+    156.596,
+    "Chorus"
+   ],
+   [
+    183.83,
+    "Breakdown"
+   ],
+   [
+    197.447,
+    "Instrumental"
+   ],
+   [
+    224.681,
+    "Tag"
+   ],
+   [
+    231.489,
+    "Outro"
+   ]
+  ]
  }
 ]
