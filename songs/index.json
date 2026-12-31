@@ -100,5 +100,56 @@
     "Outro"
    ]
   ]
+ },
+ {
+  "id": "jeigu-buciau",
+  "title": "Jeigu būčiau",
+  "artist": "Jessica Shy",
+  "key": "B minor",
+  "tempo": 114.0,
+  "capo": 2,
+  "length": 153.684,
+  "sections": [
+   [
+    0.0,
+    "Intro"
+   ],
+   [
+    8.421,
+    "Verse 1"
+   ],
+   [
+    25.263,
+    "Pre-chorus"
+   ],
+   [
+    42.105,
+    "Chorus"
+   ],
+   [
+    58.947,
+    "Hook"
+   ],
+   [
+    67.368,
+    "Verse 2"
+   ],
+   [
+    84.211,
+    "Pre-chorus"
+   ],
+   [
+    101.053,
+    "Chorus"
+   ],
+   [
+    117.895,
+    "Chorus"
+   ],
+   [
+    134.737,
+    "Outro (hook)"
+   ]
+  ]
  }
 ]
